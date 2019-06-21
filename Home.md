@@ -1,0 +1,1 @@
+A collection of recipes and scripts for genome assembly and annotation
