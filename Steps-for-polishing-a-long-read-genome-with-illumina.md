@@ -11,6 +11,8 @@ bwa index [ref].fa
 bwa mem -M -t [nproc]  [ref].fa R1.fq R2.fq| samtools sort -@ [nproc] -o [ref]_ali.bam
 ```
 
+Note, you may want to remove reads with `MQ < 40` or some other filtering steps to include only good reads in the polishing step
+
 ## Depth summary
 
 Having the remapped reads is a good chance to look for any weirdness in the
