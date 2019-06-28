@@ -65,7 +65,7 @@ ggplot() + geom_rect(data=chrom_lens, aes(xmin=0, xmax=len, ymin=-1, ymax=1), co
 
 So, thats the plot, but it could be made a lot prettier. Here are some basic styling additions 
 
-```
+```r
 ggplot() + geom_rect(data=chrom_lens, aes(xmin=0, xmax=len, ymin=-1, ymax=1), colour="black", fill="white") + 
            geom_rect(data=AT, aes(xmin=start, xmax=end, ymin=-0.98, ymax=0.98), fill="steelblue")  +
            #geom_label_repel(data=avr, aes(x=(start+end)/2, y=1.5, label=name), nudge_y=1) + 
