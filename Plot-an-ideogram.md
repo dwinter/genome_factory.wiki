@@ -67,16 +67,21 @@ So, thats the plot, but it could be made a lot prettier. Here are some basic sty
 
 ```
 ggplot() + geom_rect(data=chrom_lens, aes(xmin=0, xmax=len, ymin=-1, ymax=1), colour="black", fill="white") + 
-           geom_rect(data=AT, aes(xmin=start, xmax=end, ymin=-0.95, ymax=0.95), fill="steelblue")  +
-           geom_label_repel(data=avr, aes(x=(start+end)/2, y=1.5, label=name), nudge_y=1) + 
+           geom_rect(data=AT, aes(xmin=start, xmax=end, ymin=-0.98, ymax=0.98), fill="steelblue")  +
+           #geom_label_repel(data=avr, aes(x=(start+end)/2, y=1.5, label=name), nudge_y=1) + 
+           geom_point(data=SM, aes(x=start, y=2), colour="forestgreen") +
+           geom_text(data=cnames, aes(x=1.2e6, y=-1.7, label=cname)) +
            geom_point(data=eff, aes(x=(start+end)/2, y=1.5)) + 
            facet_wrap(~chrom, ncol=4) + 
            scale_x_continuous("Position (Mb)", label=function(x) x/1e6) + 
-           scale_y_continuous(limits=c(-1.5,5)) +
+           scale_y_continuous(limits=c(-2,5)) +
            theme_minimal() +
            theme(legend.position = "none",
+              panel.spacing = unit(2, "pt"),
               panel.grid = element_blank(),
               axis.title.y = element_blank(),
               axis.text.y = element_blank(),
-              axis.ticks.y  = element_blank()
+              axis.ticks.y  = element_blank(),
+              strip.text = element_blank()
+
            )
