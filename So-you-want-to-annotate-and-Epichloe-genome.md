@@ -347,7 +347,8 @@ flatten_ortho <- function(spp_col, ortho_col, spp_name){
 process_ortho_file <- function(ortho_df){
     group <- sprintf("og_%04d", 1:nrow(ortho_df))
     spp_cols <- 4:ncol(ortho_df)
-    spp_names <- sapply(str_split(ortho_df[1,spp_cols], "_"), "[[", 1) #hard-coded as locus tag!
+    good_gene <- which((ortho_df$V1 == ortho_df$V2) & (ortho_df$V2 == length(spp_cols)))[1]
+    spp_names <- sapply(str_split(ortho_df[good_gene,spp_cols], "_"), "[[", 1) #hard-coded as locus tag!
     per_gene <- lapply(4:ncol(ortho_df), function(i) {
           flatten_ortho(ortho_df[,i], ortho_col = group, spp_name = spp_names[[i-3]])
     })
