@@ -2,11 +2,11 @@ This page is designed to gather together useful information for people starting 
 
 ## _Epichloë_ is a fungus that lives in grass
 
-Most papers and talks on  _Epichloë_ start with a discussion on a the fungi's life-cycle. With good reason -- lot's of our motivating questions relate to how the fungus can live in such close-association with a grass species. Chris Shardl's review here (Shardl, 2010: https://doi.org/10.3417/2009144) is a great intro to this. Though note it uses some older names for some species
+Most papers and talks on  _Epichloë_ start with a discussion on a the fungi's life-cycle. With good reason -- lot's of our motivating questions relate to how the fungus can live in such close-association with a grass species. Chris Shardl's review here (Shardl, 2010: https://doi.org/10.3417/2009144) is a good overview of the  of what we know about this fungus. Though, note it, [uses some older names for some species](#What-is-a-Neotyphodium-or-an-Epichloae?)
 
 ## Why does the second 'e' have dots over it?
 
-The dots are called diaeresis and they denote the the fact the "o" and "e" get their own sound (like adjacent vowels would in Te Reo Maori) and don't un together like they might in English. If you want to ensure the dots come through in LateX your can do `\textit{Epichlo{ë}}` or ven make a macro to save you time `\newcommand{\epi}{{\textit {Epichlo{ë}}}}`. There is propbably a way to make a new macro in Word too...
+The dots are called diaeresis and they denote the the fact the "o" and "e" get their own sound (like adjacent vowels would in Te Reo Maori) and don't un together like they might in English. If you want to ensure the dots come through in LateX your can do `\textit{Epichlo{ë}}` or even define a macro to save you time `\newcommand{\epi}{{\textit {Epichlo{ë}}}}`. There is probably a way to make a new macro in Word too...
 
 
 ## What is a Neotyphodium or an Epichloae?
