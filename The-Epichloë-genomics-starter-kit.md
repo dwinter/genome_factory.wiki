@@ -8,7 +8,7 @@ A key part of the fungal-plant interaction is the production of secondary metabo
 
 ## Why does the second 'e' have dots over it?
 
-The dots are called diaeresis and they denote the the fact the "o" and "e" get their own sound (like adjacent vowels would in Te Reo Maori) and don't un together like they might in English. If you want to ensure the dots come through in LateX your can do `\textit{Epichlo{ë}}` or even define a macro to save you time `\newcommand{\epi}{{\textit {Epichlo{ë}}}}`. There is probably a way to make a new macro in Word too...
+The dots are called diaeresis and they denote the the fact the "o" and "e" get their own sound (like adjacent vowels would in Te Reo Māori) and don't un together like they might in English. If you want to ensure the dots come through in LateX your can do `\textit{Epichlo{ë}}` or even define a macro to save you time `\newcommand{\epi}{{\textit {Epichlo{ë}}}}`. There is probably a way to make a new macro in Word too...
 
 
 ## What is a Neotyphodium or an Epichloae?
