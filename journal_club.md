@@ -2,7 +2,7 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 **Thurs 13th Feb 2020 1pm in D5.02**
-+ Murray: 
++ Murray: Fu et al (2014). MLGO: phylogeny reconstruction and ancestral inference from gene-order data. BMC Bioinformatics. [DOI](http://www.biomedcentral.com/1471-2105/15/354)
 + David: Chen et al (2019). Allele frequency dynamics in a pedigreed natural population. _PNAS_ [10.1073/pnas.1813852116](https://doi.org/10.1073/pnas.1813852116)
 
 + Georgi: 
