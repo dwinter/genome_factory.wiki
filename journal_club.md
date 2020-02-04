@@ -4,6 +4,7 @@ If you have time, add the name of the journal you're looking at and a link ;p
 **Thurs 13th Feb 2020 1pm in D5.02**
 + Murray: 
 + David: 
++ Georgi: 
 + Baojun: 
 + Kate: 
 + Monika: 
@@ -14,6 +15,7 @@ If you have time, add the name of the journal you're looking at and a link ;p
 **Thurs 20th Feb 2020 1pm**
 + Murray: 
 + David: 
++ Georgi: 
 + Baojun:
 + Kate:  
 + Monika: 
