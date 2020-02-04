@@ -13,8 +13,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Imogen: 
 + Fiona:
 
-**Thurs 20th Feb 2020 1pm**
-+ Murray: 
+**Thurs 20th Feb 2020 1pm** 
 + David: 
 + Georgi: 
 + Baojun:
