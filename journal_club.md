@@ -1,0 +1,29 @@
+# Cox Lab Journal Club
+If you have time, add the name of the journal you're looking at and a link ;p
+
+**Thurs 13th Feb 2020 1pm**
++ Murray: 
++ David: 
++ Baojun: 
++ Kate: 
++ Monika: 
++ Anna: 
++ Imogen: 
++ Fiona:
+
+**Thurs 20th Feb 2020 1pm**
++ Murray: 
++ David: 
++ Baojun:
++ Kate:  
++ Monika: 
++ Anna: 
++ Imogen: 
++ Fiona:
+
+**Thurs 27th Feb 2020 12 noon**
+
+
+**Thurs 5th March 2020 12 noon**
+
+
