@@ -1,5 +1,5 @@
 # Cox Lab Journal Club
-If you have time, add the name of the journal you're looking at and a link ;p
+If you have time, add the name of the paper you're looking at and a link ;p
 
 **Thurs 13th Feb 2020 1pm in D5.02**
 + Murray: 
@@ -7,7 +7,7 @@ If you have time, add the name of the journal you're looking at and a link ;p
 
 + Georgi: 
 + Baojun: 
-+ Kate: 
++ Kate: Xie et al (2019). Biased gene retention during diploidization in Brassica linked to three-dimensional genome organization. [Nat. Plants 5, 822–832.](https://doi.org/10.1038/s41477-019-0479-8)
 + Monika: 
 + Anna: 
 + Imogen: 
