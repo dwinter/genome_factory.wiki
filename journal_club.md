@@ -1,7 +1,7 @@
 # Cox Lab Journal Club
 If you have time, add the name of the journal you're looking at and a link ;p
 
-**Thurs 13th Feb 2020 1pm**
+**Thurs 13th Feb 2020 1pm in D5.02**
 + Murray: 
 + David: 
 + Baojun: 
@@ -21,9 +21,9 @@ If you have time, add the name of the journal you're looking at and a link ;p
 + Imogen: 
 + Fiona:
 
-**Thurs 27th Feb 2020 12 noon**
+**Thurs 27th Feb 2020 12 noon in D5.02**
 
 
-**Thurs 5th March 2020 12 noon**
+**Thurs 5th March 2020 12 noon in D5.02**
 
 
