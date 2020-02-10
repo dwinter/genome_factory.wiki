@@ -11,7 +11,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Monika: 
 + Anna: Matos et al (2019). Allele-specific expression variation at different ploidy levels in *Squalius alburnoides*. [Scientific Reports 9, 3688.](https://doi.org/10.1038/s41598-019-40210-8)
 + Imogen: Tom van der Valk et al (2020). The Genome of the Endangered Dryas Monkey Provides New Insights into the Evolutionary History of the Vervets, Molecular Biology and Evolution, Volume 37, Issue 1, January 2020, Pages 183–194, https://doi.org/10.1093/molbev/msz213
-+ Fiona:
++ Fiona: Anna-Maria Borshagovski et al (2019), Pale by comparison: competitive interactions between signaling female glow-worms, Behavioral Ecology, Volume 30, Issue 1, January/February 2019, Pages 20–26, https://doi.org/10.1093/beheco/ary161
 
 **Thurs 20th Feb 2020 1pm** 
 + David: 
