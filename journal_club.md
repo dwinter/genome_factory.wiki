@@ -8,7 +8,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Georgi: 
 + Baojun: Pelechano et al (2013) Extensive transcriptional heterogeneity revealed by isoform profiling (https://www.nature.com/articles/nature12121)
 + Kate: Xie et al (2019). Biased gene retention during diploidization in Brassica linked to three-dimensional genome organization. [Nat. Plants 5, 822–832.](https://doi.org/10.1038/s41477-019-0479-8)
-+ Monika: 
++ Monika: Castellano et al (2019), Impact of Mutation Rate and Selection at Linked Sites on DNA Variation across the Genomes of Humans and Other Homininaeh _Genome Biology and Evolution) [12:3550–3561](https://doi.org/10.1093/gbe/evz215)
 + Anna: Matos et al (2019). Allele-specific expression variation at different ploidy levels in *Squalius alburnoides*. [Scientific Reports 9, 3688.](https://doi.org/10.1038/s41598-019-40210-8)
 + Imogen: Tom van der Valk et al (2020). The Genome of the Endangered Dryas Monkey Provides New Insights into the Evolutionary History of the Vervets, Molecular Biology and Evolution, Volume 37, Issue 1, January 2020, Pages 183–194, https://doi.org/10.1093/molbev/msz213
 + Fiona: Anna-Maria Borshagovski et al (2019), Pale by comparison: competitive interactions between signaling female glow-worms, Behavioral Ecology, Volume 30, Issue 1, January/February 2019, Pages 20–26, https://doi.org/10.1093/beheco/ary161
