@@ -85,8 +85,8 @@ source"( which is the grass species for us) and strain identifiers.
 ## Mask repeats (badly)
 
 `funannotate` wants to soft-mask out transposons and the like to make it easier
-to find ORFs.  We have been workin with Alex Suh to do a better job on
-annotating the repeats for downestram analysis. But for this step we just need
+to find ORFs.  We have been working with Alex Suh to do a better job on
+annotating the repeats for downestream analysis. But for this step we just need
 to do a decent job of masking out repeat. `funannotate mask`  can automate this
 process, something like this.
 
@@ -128,10 +128,10 @@ There are a few steps that are best done online (I'm not downloading the whole
 interproscan database...). `funannotate remote` can download IPS hits
 
 
-### IPS for domain annotatoins
+### IPS for domain annotations
 
-Interproscan is the msot important source of "generic" annotations, it is also
-the one that akes longest to run. This coul well run for a few days. I have
+Interproscan is the most important source of "generic" annotations, it is also
+the one that takes longest to run. This could well run for a few days. I have
 found it occasionally stalls out on a few "dead" links to the servers. It is
 safe to cancel and restart a run in this case (it won't try to run each gene
 again).
@@ -166,7 +166,7 @@ on the proteins we got from the `predict` phase.
 ```
 
 `signalP` right one line per protein, we need a list of only those proteins that
-are preditcted to be secreted.. so we get to look up awk/grep syntax
+are predicted to be secreted.. so we get to look up awk/grep syntax
 
 
 ```sh
