@@ -13,15 +13,8 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Imogen: Tom van der Valk et al (2020). The Genome of the Endangered Dryas Monkey Provides New Insights into the Evolutionary History of the Vervets, Molecular Biology and Evolution, Volume 37, Issue 1, January 2020, Pages 183–194, https://doi.org/10.1093/molbev/msz213
 + Fiona: Anna-Maria Borshagovski et al (2019), Pale by comparison: competitive interactions between signaling female glow-worms, Behavioral Ecology, Volume 30, Issue 1, January/February 2019, Pages 20–26, https://doi.org/10.1093/beheco/ary161
 
-**Thurs 20th Feb 2020 1pm** 
-+ David: 
-+ Georgi: 
-+ Baojun:
-+ Kate:  
-+ Monika: 
-+ Anna: 
-+ Imogen: 
-+ Fiona:
+**Thurs 20th Feb 2020 1pm in SCD3.15** 
++ Everyone:  Harpak, A., Garud, N., Rosenberg, N.A., Petrov, D.A., Combs, M., Pennings, P.S., Munshi-South, J., 2020. Genetic Adaptation in New York City Rats. bioRxiv. https://doi.org/10.1101/2020.02.07.938969
 
 **Thurs 27th Feb 2020 12 noon in D5.02**
 
