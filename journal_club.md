@@ -1,16 +1,16 @@
 # Cox Lab Journal Club
 If you have time, add the name of the paper you're looking at and a link ;p
 
-### This week
+## This week
 **Thurs 20th Feb 2020 1pm in SCD3.15** 
 + Everyone:  Harpak, A., Garud, N., Rosenberg, N.A., Petrov, D.A., Combs, M., Pennings, P.S., Munshi-South, J., 2020. Genetic Adaptation in New York City Rats. bioRxiv. https://doi.org/10.1101/2020.02.07.938969
 
-### Next week
+## Next week
 **Thurs 27th Feb 2020 12 noon in D5.02**
 
 
 
-### Archive
+## Archive
 **Thurs 13th Feb 2020 1pm in D5.02**
 + Murray: Fu et al (2014). MLGO: phylogeny reconstruction and ancestral inference from gene-order data. BMC Bioinformatics. [DOI](http://www.biomedcentral.com/1471-2105/15/354)
 + David: Chen et al (2019). Allele frequency dynamics in a pedigreed natural population. _PNAS_ [10.1073/pnas.1813852116](https://doi.org/10.1073/pnas.1813852116)
