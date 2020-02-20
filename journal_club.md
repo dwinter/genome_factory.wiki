@@ -8,6 +8,11 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## Next week
 **Thurs 27th Feb 2020 12 noon in D5.02**
 
++ Kate:
++ Imogen:
++ Monika:
++ David: Feurtey _et al_. (Preprint) Genome compartmentalization predates species divergence in the plant pathogen genus _Zymoseptoria_. doi: https://doi.org/10.1101/864561
+
 
 
 ## Archive
