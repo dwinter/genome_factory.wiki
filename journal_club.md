@@ -9,7 +9,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 **Thurs 27th Feb 2020 12 noon in D5.02**
 
 + Kate:
-+ Imogen:
++ Imogen: Multitrait analysis of glaucoma identifies new risk loci and enables polygenic prediction of disease susceptibility and progression. https://www.nature.com/articles/s41588-019-0556-y
 + Monika:
 + David: Feurtey _et al_. (Preprint) Genome compartmentalization predates species divergence in the plant pathogen genus _Zymoseptoria_. doi: https://doi.org/10.1101/864561
 
