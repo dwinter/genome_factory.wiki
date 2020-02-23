@@ -8,7 +8,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## Next week
 **Thurs 27th Feb 2020 12 noon in D5.02**
 
-+ Kate:
++ Kate: Sullivan et al., (2020) The Mitogenome of Norway Spruce and a Reappraisal of Mitochondrial Recombination in Plants, GBE, vol 12, 1:3586–3598, https://doi.org/10.1093/gbe/evz263
 + Imogen: Multitrait analysis of glaucoma identifies new risk loci and enables polygenic prediction of disease susceptibility and progression. https://www.nature.com/articles/s41588-019-0556-y
 + Monika:
 + David: Feurtey _et al_. (Preprint) Genome compartmentalization predates species divergence in the plant pathogen genus _Zymoseptoria_. doi: https://doi.org/10.1101/864561
