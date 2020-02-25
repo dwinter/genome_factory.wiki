@@ -41,10 +41,10 @@ str(head(all_golist))
 ```
 
 ## Formatting the gene list
-For the topGO analysis, you'll also need to generate a factor with two levels of `0` or `1`, that essentially denotes whether a given gene is interesting or not.
+For the topGO analysis, you'll also need to generate a factor with two levels; `0` or `1`, that essentially denotes whether a given gene is interesting or not.
 Starting with your `dataframe` where:
 * **column 1** contains gene names (in the same format as they appear in `all_golist`); 1 gene per row
-* **column 2**, here called `interestingness`, contains some kind of notation identifying whether each gene is interesting or not
+* **column 2**, here called `interestingness`, contains some kind of notation identifying whether each gene is interesting or not (here, `yes` identifies a gene as part of our interesting subset)
 
 you can then use the following code:
 ```R
