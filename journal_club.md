@@ -2,20 +2,30 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Thurs 20th Feb 2020 1pm in SCD3.15** 
-+ Everyone:  Harpak, A., Garud, N., Rosenberg, N.A., Petrov, D.A., Combs, M., Pennings, P.S., Munshi-South, J., 2020. Genetic Adaptation in New York City Rats. bioRxiv. https://doi.org/10.1101/2020.02.07.938969
+**Thursday 5 March 2020 12 noon in D5.02** 
++ Murray: Beagan and Phillips-Cremins. 2020. On the existence and functionality of topologically associating domains. Nature Genetics 52:8-16. (https://doi.org/10.1038/s41588-019-0561-1)
++ XXX: XXX
++ XXX: XXX
++ XXX: XXX
 
 ## Next week
-**Thurs 27th Feb 2020 12 noon in D5.02**
+**Thursday 12 March 2020 12 noon in D5.02**
+(Murray probably away)
++ XXX: XXX
++ XXX: XXX
++ XXX: XXX
++ XXX: XXX
 
+## Archive
+**Thurs 27th Feb 2020 12 noon in D5.02**
 + Kate: Sullivan et al., (2020) The Mitogenome of Norway Spruce and a Reappraisal of Mitochondrial Recombination in Plants, GBE, vol 12, 1:3586–3598, https://doi.org/10.1093/gbe/evz263
 + Imogen: Multitrait analysis of glaucoma identifies new risk loci and enables polygenic prediction of disease susceptibility and progression. https://www.nature.com/articles/s41588-019-0556-y
 + Monika: Hsieh _et al_. 2019; Adaptive archaic introgression of copy number variants and the discovery of previously unknown human genes, Sience, Vol 366, Issue 6463, https://science.sciencemag.org/content/366/6463/eaax2083
 + David: Feurtey _et al_. (Preprint) Genome compartmentalization predates species divergence in the plant pathogen genus _Zymoseptoria_. doi: https://doi.org/10.1101/864561
 
+**Thurs 20th Feb 2020 1pm in SCD3.15** 
++ Everyone:  Harpak, A., Garud, N., Rosenberg, N.A., Petrov, D.A., Combs, M., Pennings, P.S., Munshi-South, J., 2020. Genetic Adaptation in New York City Rats. bioRxiv. https://doi.org/10.1101/2020.02.07.938969
 
-
-## Archive
 **Thurs 13th Feb 2020 1pm in D5.02**
 + Murray: Fu et al (2014). MLGO: phylogeny reconstruction and ancestral inference from gene-order data. BMC Bioinformatics. [DOI](http://www.biomedcentral.com/1471-2105/15/354)
 + David: Chen et al (2019). Allele frequency dynamics in a pedigreed natural population. _PNAS_ [10.1073/pnas.1813852116](https://doi.org/10.1073/pnas.1813852116)
@@ -25,8 +35,3 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Anna: Matos et al (2019). Allele-specific expression variation at different ploidy levels in *Squalius alburnoides*. [Scientific Reports 9, 3688.](https://doi.org/10.1038/s41598-019-40210-8)
 + Imogen: Tom van der Valk et al (2020). The Genome of the Endangered Dryas Monkey Provides New Insights into the Evolutionary History of the Vervets, Molecular Biology and Evolution, Volume 37, Issue 1, January 2020, Pages 183–194, https://doi.org/10.1093/molbev/msz213
 + Fiona: Anna-Maria Borshagovski et al (2019), Pale by comparison: competitive interactions between signaling female glow-worms, Behavioral Ecology, Volume 30, Issue 1, January/February 2019, Pages 20–26, https://doi.org/10.1093/beheco/ary161
-
-
-
-
-
