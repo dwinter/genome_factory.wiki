@@ -9,7 +9,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + XXX: XXX
 
 ## Next week
-**Thursday 12 March 2020 12 noon in D5.02**
+**Thursday 12 March 2020 12 noon in D5.02**<br>
 (Murray probably away)
 + XXX: XXX
 + XXX: XXX
