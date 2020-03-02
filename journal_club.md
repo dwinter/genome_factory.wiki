@@ -4,7 +4,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## This week
 **Thursday 5 March 2020 12 noon in D5.02** 
 + Murray: Beagan and Phillips-Cremins. 2020. On the existence and functionality of topologically associating domains. Nature Genetics 52:8-16. (https://doi.org/10.1038/s41588-019-0561-1)
-+ XXX: XXX
++ Anna: Herron et al (2019). *De novo* origins of multicellularity in response to predation. [Scientific Reports 9, 2328.](https://doi.org/10.1038/s41598-019-39558-8)
 + XXX: XXX
 + XXX: XXX
 
@@ -22,6 +22,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Imogen: Multitrait analysis of glaucoma identifies new risk loci and enables polygenic prediction of disease susceptibility and progression. https://www.nature.com/articles/s41588-019-0556-y
 + Monika: Hsieh _et al_. 2019; Adaptive archaic introgression of copy number variants and the discovery of previously unknown human genes, Sience, Vol 366, Issue 6463, https://science.sciencemag.org/content/366/6463/eaax2083
 + David: Feurtey _et al_. (Preprint) Genome compartmentalization predates species divergence in the plant pathogen genus _Zymoseptoria_. doi: https://doi.org/10.1101/864561
++ Cake: Vegan hummingbird cake
 
 **Thurs 20th Feb 2020 1pm in SCD3.15** 
 + Everyone:  Harpak, A., Garud, N., Rosenberg, N.A., Petrov, D.A., Combs, M., Pennings, P.S., Munshi-South, J., 2020. Genetic Adaptation in New York City Rats. bioRxiv. https://doi.org/10.1101/2020.02.07.938969
