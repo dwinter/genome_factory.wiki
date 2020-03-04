@@ -6,7 +6,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Murray: Beagan and Phillips-Cremins. 2020. On the existence and functionality of topologically associating domains. Nature Genetics 52:8-16. (https://doi.org/10.1038/s41588-019-0561-1)
 + Anna: Herron et al (2019). *De novo* origins of multicellularity in response to predation. [Scientific Reports 9, 2328.](https://doi.org/10.1038/s41598-019-39558-8)
 + Fiona: Venkadesan, M., Yawar, A., Eng, C.M. et al. Stiffness of the human foot and evolution of the transverse arch. Nature (2020). https://doi.org/10.1038/s41586-020-2053-y
-+ Baojun: Widespread patterns of gene loss in the evolution of the animal kingdom
++ Baojun: Widespread patterns of gene loss in the evolution of the animal kingdom (2020).https://www.nature.com/articles/s41559-020-1129-2
 
 ## Next week
 **Thursday 12 March 2020 12 noon in D5.02**<br>
