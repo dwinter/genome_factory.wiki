@@ -10,7 +10,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## Next week
 **Monday 16th March 2020 12 noon in D5.02**<br>
 + Kate: Thomas, G.W.C., Dohmen, E., Hughes, D.S.T. et al. Gene content evolution in the arthropods. [Genome Biol 21, 15 (2020).](https://doi.org/10.1186/s13059-019-1925-7)
-+ XXX: XXX
++ Anna: Salamanna et al (2020). A rationale for the use of clotted vertebral bone marrow to aid tissue regeneration following spinal surgery. [Scientific Reports 10, 4115.](https://doi.org/10.1038/s41598-020-60934-2)
 + XXX: XXX
 + XXX: XXX
 
@@ -20,6 +20,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Anna: Herron et al (2019). *De novo* origins of multicellularity in response to predation. [Scientific Reports 9, 2328.](https://doi.org/10.1038/s41598-019-39558-8)
 + Fiona: Venkadesan, M., Yawar, A., Eng, C.M. et al. Stiffness of the human foot and evolution of the transverse arch. Nature (2020). https://doi.org/10.1038/s41586-020-2053-y
 + Baojun: Widespread patterns of gene loss in the evolution of the animal kingdom (2020). Nature Ecology & Evolution https://www.nature.com/articles/s41559-020-1129-2
++ Cake: Vegan everyday apple cake, vegan pear and coconut tart
 
 **Thurs 27th Feb 2020 12 noon in D5.02**
 + Kate: Sullivan et al., (2020) The Mitogenome of Norway Spruce and a Reappraisal of Mitochondrial Recombination in Plants, GBE, vol 12, 1:3586–3598, https://doi.org/10.1093/gbe/evz263
