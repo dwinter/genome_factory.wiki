@@ -84,7 +84,7 @@ inside the container, run the setup. Note in order to be compatible with the con
 ```
 funannotate setup -d funannotate_db
 ```
-copy the folder to your server if needed using scp (look it up).
+copy the folder to your server if needed using scp.
 
 ### running funannotate
 Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). I set up a species dir with a folder for each species I wanted to annotate and then ran the containers on scripts in each species folder with a command like below:
