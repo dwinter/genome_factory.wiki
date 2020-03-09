@@ -127,7 +127,7 @@ funannotate clean -i $SPECIES.fa -o $SPECIES.clean.fa
 awk '{gsub(">{.}*s", $2); print $1 }' $SPECIES.clean.fa > $SPECIES.short.fa
 
 # softmask fasta file using close relative library
-funannotate mask -i $SPECIES.short.fa -o $SPEICES.masked.fa -m repeatmasker -l ../../Epichloe_repeats_libs/$LIB --cpus 90
+funannotate mask -i $SPECIES.short.fa -o $SPECIES.masked.fa -m repeatmasker -l ../../Epichloe_repeats_libs/$LIB --cpus 90
 
 # predict genes
 funannotate predict -i $SPECIES.masked.fa --species $SP_NAME --isolate $ISOLATE -o $SPECIES_genes --cpus 90
