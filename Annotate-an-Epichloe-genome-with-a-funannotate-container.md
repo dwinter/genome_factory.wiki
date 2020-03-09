@@ -1,0 +1,136 @@
+# Funannotate container
+
+Singularity containers are popular in science as they make it easy to reproduce an analysis. The container is a complete (lite) operating system, with all the required software and dependencies. You can run a container from a folder in your system and this folder then becomes the root (/) of the container while it is running. You can grab containers that other people have made from shub. Or you can make your own. See https://singularity.lbl.gov/ for details.
+
+[Tom Harrop](https://github.com/TomHarrop) in Otago has kindly made a container for the fungal annotation pipeline Funannotate. It is particularly devilish to install, so using this container will save time, and also allows you to run funannotate in the cloud or on Massey servers without having to install the entire pipeline and its dependencies.
+
+## First step is to install Singularity
+
+You can find details on how to do this here:
+https://sylabs.io/guides/3.0/user-guide/installation.html
+
+### install dependencies
+```ssh
+sudo apt-get update && sudo apt-get install -y \
+    build-essential \
+    libssl-dev \
+    uuid-dev \
+    libgpgme11-dev \
+    squashfs-tools \
+    libseccomp-dev \
+    pkg-config
+```
+
+### install GO 
+This is the programing language which singularity is built with.
+
+```ssh
+export VERSION=1.13.7 OS=linux ARCH=amd64 && \
+    wget https://dl.google.com/go/go$VERSION.$OS-$ARCH.tar.gz && \
+    sudo tar -C /usr/local -xzvf go$VERSION.$OS-$ARCH.tar.gz && \
+    rm go$VERSION.$OS-$ARCH.tar.gz
+```
+### setup GO environment
+```ssh
+echo 'export GOPATH=${HOME}/go' >> ~/.bashrc && \
+    echo 'export PATH=/usr/local/go/bin:${PATH}:${GOPATH}/bin' >> ~/.bashrc && \
+    source ~/.bashrc
+```
+
+### install dep for dependency resolution
+```ssh
+go get -u github.com/golang/dep/cmd/dep
+```
+### install the 3.5.2 release (latest stable version at time of installation)
+Note change the VERSION in the code block below to reflect the version you are installing
+
+```ssh
+wget "https://github.com/sylabs/singularity/releases/download/v3.5.2/singularity-3.5.2.tar.gz"
+export VERSION=3.5.2 && # adjust this as necessary \
+    mkdir -p $GOPATH/src/github.com/sylabs && \
+    cd $GOPATH/src/github.com/sylabs && \
+    wget https://github.com/sylabs/singularity/releases/download/v${VERSION}/singularity-${VERSION}.tar.gz && \
+    tar -xzf singularity-${VERSION}.tar.gz && \
+    cd ./singularity && \
+    ./mconfig
+cd builddir
+make
+```
+
+## To run Tom's Funannotate container:
+You can see details of the container Tom built on his [github page](https://github.com/TomHarrop/funannotate-singularity)
+
+### grab the container from shub
+```ssh
+singularity pull shub://TomHarrop/funannotate-singularity:funannotate_1.7.4
+```
+### Genemark requires users to register for a licence key. <<<< MANUAL STEP that might need updating!!!!
++ get licence from http://exon.gatech.edu/GeneMark/license_download.cgi 
++ put it into the home directory before starting
+```ssh
+cp gm_key_64 ~/.gm_key
+```
+
+### Setup databases to run funannotate.
+I could not get the databases to download to the server. I got around this by running funannotate locally on my desktop and then copying that to my data folder in the server.
+
+I did this by running a singularity shell with funannotate (interactive) and then running the funannotate setup.
+
+```ssh
+singularity shell funannotate-singularity_funannotate_1.7.4.sif
+```
+inside the container, run the setup. Note in order to be compatible with the container you must keep the default database name 'funannotate_db'. (You will see a 'Singularity >' prompt)
+```
+funannotate setup -d funannotate_db
+```
+copy the folder to your server if needed using scp (look it up).
+
+### running funannotate
+Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). I set up a species dir with a folder for each species I wanted to annotate and then ran the containers on scripts in each species folder with a command like below:
+
+```ssh
+singularity exec funannotate-singularity_funannotate_1.7.4.sif ./species/E.elymi_E757/E.elymi_E757.fun > species/E.elymi_E757/funannotate.log
+```
+
+Example script:
+```ssh
+# open funannotate in the main dir (root for singularity)
+# run following script for each species
+# change species information at the top of the script
+
+#!usr/bin/bash
+
+# set species information
+SPECIES=E.amarillans_E4668
+LIB=Eam_consensi.fa
+SP_NAME="Epichloe amarillans"
+ISOLATE=E4668
+
+echo "species = $SPECIES"
+echo "repeat-mask library = $LIB"
+echo "species name = $SP_NAME"
+echo "isolate = $ISOLATE"
+
+# move into species folder
+cd species/$SPECIES
+
+# setup funannoate so it knows where all the up-to-date databases are
+funannotate setup -d ../../funannotate_db
+export  FUNANNOTATE_DB=/data/klee3/Epichloe_comp_gens/annotation/KL_ann/funannotate_db
+
+# clean the fasta file (remove short sequences <500bp and duplicates)
+funannotate clean -i $SPECIES.fa -o $SPECIES.clean.fa
+
+# shorten fasta header names
+awk '{gsub(">{.}*s", $2); print $1 }' $SPECIES.clean.fa > $SPECIES.short.fa
+
+# softmask fasta file using close relative library
+funannotate mask -i $SPECIES.short.fa -o $SPEICES.masked.fa -m repeatmasker -l ../../Epichloe_repeats_libs/$LIB --cpus 90
+
+# predict genes
+funannotate predict -i $SPECIES.masked.fa --species $SP_NAME --isolate $ISOLATE -o $SPECIES_genes --cpus 90
+
+```
+
+
+
