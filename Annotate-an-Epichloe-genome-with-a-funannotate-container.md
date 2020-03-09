@@ -42,7 +42,8 @@ echo 'export GOPATH=${HOME}/go' >> ~/.bashrc && \
 go get -u github.com/golang/dep/cmd/dep
 ```
 ### install the 3.5.2 release (latest stable version at time of installation)
-Note change the VERSION in the code block below to reflect the version you are installing
++ check for the latest version on the [release page](https://github.com/sylabs/singularity/releases)
++ change the VERSION in the code block below to reflect the version you are installing
 
 ```ssh
 wget "https://github.com/sylabs/singularity/releases/download/v3.5.2/singularity-3.5.2.tar.gz"
