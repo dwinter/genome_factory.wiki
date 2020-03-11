@@ -4,7 +4,7 @@ Singularity containers are popular in science as they make it easy to reproduce 
 
 [Tom Harrop](https://github.com/TomHarrop) in Otago has kindly made a container for the fungal annotation pipeline Funannotate. It is particularly devilish to install, so using this container will save time, and also allows you to run funannotate in the cloud or on Massey servers without having to install the entire pipeline and its dependencies.
 
-For those who think this is TLTR. Two quirks to be aware of:
+For those who think this page is TLTR. Two quirks to be aware of:
 + Genemark requires users to register to get a key (every 400 days), so you will need to download that and put it in your home drive before running funannotate.
 + The funannotate container seems to have a hard path to the database. Therefore you must have it in the folder you download the container into and you must call it 'funannotate_db'.
 
