@@ -94,7 +94,8 @@ singularity exec funannotate-singularity_funannotate_1.7.4.sif ./species/E.elymi
 ```
 
 Example script:
-+ note that the 'funannotate sort' command annoyed me as it sorted the fasta file by sequence size and then renamed the sequences contig_1, contig_2..... I used an awk command to get rid of everything after the first space in the header line and it seems to have shortened the name enough for Funannotate to be happy without losing contig name info. 
++ note that the 'funannotate sort' command annoyed me as it sorted the fasta file by sequence size and then renamed the sequences contig_1, contig_2..... I used an awk command to get rid of everything after the first space in the header line and it seems to have shortened the name enough for Funannotate to be happy without losing contig name info. (Note this only works if the initial part of the name is unique and less than 16 characters)
+
 ```ssh
 # open funannotate in the main dir (root for singularity)
 # run following script for each species
@@ -105,7 +106,7 @@ Example script:
 # set species information
 SPECIES=E.amarillans_E4668
 LIB=Eam_consensi.fa
-SP_NAME="Epichloe amarillans"
+SP_NAME='"Epichloe amarillans"'
 ISOLATE=E4668
 
 echo "species = $SPECIES"
@@ -127,10 +128,11 @@ funannotate clean -i $SPECIES.fa -o $SPECIES.clean.fa
 awk '{gsub(">{.}*s", $2); print $1 }' $SPECIES.clean.fa > $SPECIES.short.fa
 
 # softmask fasta file using close relative library
-funannotate mask -i $SPECIES.short.fa -o $SPECIES.masked.fa -m repeatmasker -l ../../Epichloe_repeats_libs/$LIB --cpus 90
+funannotate mask -i $SPECIES.short.fa -o $SPECIES.masked.fa -m repeatmasker -l ../../Epichloe_repeats_libs/$LIB --cpus 20
 
 # predict genes
-funannotate predict -i $SPECIES.masked.fa --species $SP_NAME --isolate $ISOLATE -o $SPECIES_genes --cpus 90
+# note that using the unix variable $SP_NAME would not work within the funannotate command. Put it in manually.
+funannotate predict -i $SPECIES.masked.fa --species "Epichloe amarillans" --isolate $ISOLATE -o $SPECIES_genes --cpus 20
 
 ```
 
