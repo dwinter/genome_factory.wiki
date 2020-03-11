@@ -102,6 +102,7 @@ singularity exec funannotate-singularity_funannotate_1.7.4.sif ./species/E.elymi
 
 Example script:
 + note that the 'funannotate sort' command annoyed me as it got rid of useful information. It sorted the fasta file by sequence size and then renamed the sequences contig_1, contig_2..... I used an awk command to get rid of everything after the first space in the header line and it seems to have shortened the name enough for Funannotate to be happy without losing contig name info. (Note this only works if the initial part of the name is unique and less than 16 characters).
++ change the export command to reflect the location of your funannotate_db folder
 
 ```ssh
 # open funannotate in the main dir (root for singularity)
@@ -126,7 +127,7 @@ cd species/$SPECIES
 
 # setup funannoate so it knows where all the up-to-date databases are
 funannotate setup -d ../../funannotate_db
-export  FUNANNOTATE_DB=/data/klee3/Epichloe_comp_gens/annotation/KL_ann/funannotate_db
+export  FUNANNOTATE_DB=<path_to_funannotate_db>
 
 # clean the fasta file (remove short sequences <500bp and duplicates)
 funannotate clean -i $SPECIES.fa -o $SPECIES.clean.fa
