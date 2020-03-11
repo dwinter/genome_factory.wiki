@@ -124,8 +124,12 @@ export  FUNANNOTATE_DB=/data/klee3/Epichloe_comp_gens/annotation/KL_ann/funannot
 # clean the fasta file (remove short sequences <500bp and duplicates)
 funannotate clean -i $SPECIES.fa -o $SPECIES.clean.fa
 
-# shorten fasta header names
-awk '{gsub(">{.}*s", $2); print $1 }' $SPECIES.clean.fa > $SPECIES.short.fa
+# arrange sequences by size and re-name as scaffold_1, scaffold_2 .. etc (I used the awk command below instead)
+funannotate sort -i $SPECIES.clean.fa -o $SPECIES.short.fa
+
+# shorten fasta header names if you don't want to use the sort command above 
+# (this only works for space delimited header with a unique and short - less than 16 character - first word)
+# awk '{gsub(">{.}*s", $2); print $1 }' $SPECIES.clean.fa > $SPECIES.short.fa
 
 # softmask fasta file using close relative library
 funannotate mask -i $SPECIES.short.fa -o $SPECIES.masked.fa -m repeatmasker -l ../../Epichloe_repeats_libs/$LIB --cpus 20
