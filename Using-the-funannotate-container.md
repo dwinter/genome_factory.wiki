@@ -84,17 +84,20 @@ inside the container, run the setup. Note in order to be compatible with the con
 ```
 funannotate setup -d funannotate_db
 ```
-copy the folder to your server if needed using scp.
+copy the funannotate_db folder to your server if needed using scp.
 
 ### running funannotate
-Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). I set up a species dir with a folder for each species I wanted to annotate and then ran the containers on scripts in each species folder with a command like below:
+Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). 
+
+To set up on the server, I had a directory with my funannotate_db, the funannotate sif file from Tom, and a 'species' directory with a folder for each species containing the genome in fasta format and a script to run funannotate on it (which I called <species_name.fun>, see below for example script). I ran the files using a command like below:
 
 ```ssh
-singularity exec funannotate-singularity_funannotate_1.7.4.sif ./species/E.elymi_E757/E.elymi_E757.fun > species/E.elymi_E757/funannotate.log
+singularity exec funannotate-singularity_funannotate_1.7.4.sif ./species/E.elymi_E757/E.elymi_E757.fun
+
 ```
 
 Example script:
-+ note that the 'funannotate sort' command annoyed me as it sorted the fasta file by sequence size and then renamed the sequences contig_1, contig_2..... I used an awk command to get rid of everything after the first space in the header line and it seems to have shortened the name enough for Funannotate to be happy without losing contig name info. (Note this only works if the initial part of the name is unique and less than 16 characters)
++ note that the 'funannotate sort' command annoyed me as it got rid of useful information. It sorted the fasta file by sequence size and then renamed the sequences contig_1, contig_2..... I used an awk command to get rid of everything after the first space in the header line and it seems to have shortened the name enough for Funannotate to be happy without losing contig name info. (Note this only works if the initial part of the name is unique and less than 16 characters).
 
 ```ssh
 # open funannotate in the main dir (root for singularity)
