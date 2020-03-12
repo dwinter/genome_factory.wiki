@@ -63,7 +63,7 @@ make
 ```
 
 ## To run Tom's Funannotate container:
-You can see details of the container Tom built on his [github page](https://github.com/TomHarrop/funannotate-singularity)
+You can see details of the container Tom built on his [github page](https://github.com/TomHarrop/funannotate-singularity). Check which is the latest stable version.
 
 ### grab the container from shub
 ```ssh
@@ -79,7 +79,7 @@ cp gm_key_64 ~/.gm_key
 ### Setup databases to run funannotate.
 I could not get the databases to download to the server. I got around this by running funannotate locally on my desktop and then copying that to my data folder in the server.
 
-I did this by running a singularity shell with funannotate (interactive) and then running the funannotate setup.
+I did this on my desktop by running a singularity shell with funannotate (interactive) and then running the funannotate setup.
 
 ```ssh
 singularity shell funannotate-singularity_funannotate_1.7.4.sif
@@ -88,10 +88,10 @@ inside the container, run the setup. Note in order to be compatible with the con
 ```
 funannotate setup -d funannotate_db
 ```
-copy the funannotate_db folder to your server if needed using scp.
+Then copy the funannotate_db folder to your server if needed using scp.
 
 ### running funannotate
-Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). 
+Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts for each species using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). 
 
 To set up on the server, I had a directory with my funannotate_db, the funannotate sif file from Tom, and a 'species' directory with a folder for each species containing the genome in fasta format and a script to run funannotate on it (which I called <species_name.fun>, see below for example script). I ran the files using a command like below:
 
@@ -101,7 +101,7 @@ singularity exec funannotate-singularity_funannotate_1.7.4.sif ./species/E.elymi
 ```
 
 Example script:
-+ note that the 'funannotate sort' command annoyed me as it got rid of useful information. It sorted the fasta file by sequence size and then renamed the sequences contig_1, contig_2..... I used an awk command to get rid of everything after the first space in the header line and it seems to have shortened the name enough for Funannotate to be happy without losing contig name info. (Note this only works if the initial part of the name is unique and less than 16 characters).
++ note that the 'funannotate sort' command annoyed me as it got rid of useful information. It sorted the fasta file by sequence size and then renamed the sequences contig_1, contig_2..... Where possible I used an awk command instead to get rid of everything after the first space in the header line and it seems to have shortened the name enough for Funannotate to be happy without losing contig name info. (Note this only works if the initial part of the name is unique and less than 16 characters).
 + change the export command to reflect the location of your funannotate_db folder
 
 ```ssh
