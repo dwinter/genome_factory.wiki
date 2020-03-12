@@ -6,7 +6,8 @@ Singularity containers are popular in science as they make it easy to reproduce 
 
 For those who think this page is TLTR. Two quirks to be aware of:
 + Genemark requires users to register to get a key (every 400 days), so you will need to download that and put it in your home drive before running funannotate.
-+ The funannotate container seems to have a hard path to the database. Therefore you must have it in the folder you download the container into and you must call it 'funannotate_db'.
++ I couldn't get the funannotate database to download onto the server (probably due to some firewall). I got around this by downloading a database locally and then scp-ing that to the server.
++ I couldn't get the funannotate container to deviate from its default path to the database (Although you can try by changing the  FUNANNOTATE_DB variable or setting it using the -d option). I got around this by setting the database in the same folder as my container and calling it 'funannotate_db'.
 
 ## First step is to install Singularity
 
@@ -92,8 +93,6 @@ Then copy the funannotate_db folder to your server if needed using scp.
 
 ### running funannotate
 Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts for each species using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). 
-
-+ Note that the funannotate database must be in the same folder that you call the funannotate container from or it won't be able to find it.
 
 To set up on the server, I had a directory with my funannotate_db, the funannotate sif file from Tom, and a 'species' directory with a folder for each species containing the genome in fasta format and a script to run funannotate on it (which I called <species_name.fun>, see below for example script). I ran the files using a command like below:
 
