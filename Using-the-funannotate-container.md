@@ -93,6 +93,8 @@ Then copy the funannotate_db folder to your server if needed using scp.
 ### running funannotate
 Once you have had a play around with running some funannotate commands on the singularity shell. I found it easiest to set the container to run scripts for each species using the exec command. Note that each time you run the container, it was best to re-run setup and add the funannotate_db location into the path (to ensure that funannotate could find your databases - it doesn't download them if it can find the folder already there). 
 
++ Note that the funannotate database must be in the same folder that you call the funannotate container from or it won't be able to find it.
+
 To set up on the server, I had a directory with my funannotate_db, the funannotate sif file from Tom, and a 'species' directory with a folder for each species containing the genome in fasta format and a script to run funannotate on it (which I called <species_name.fun>, see below for example script). I ran the files using a command like below:
 
 ```ssh
