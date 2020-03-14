@@ -13,7 +13,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Anna: Salamanna et al (2020). A rationale for the use of clotted vertebral bone marrow to aid tissue regeneration following spinal surgery. [Scientific Reports 10, 4115.](https://doi.org/10.1038/s41598-020-60934-2)
 + David: Akakpo _et al_ (2020) The impact of transposable elements on the structure, evolution and function of the rice genome. [_New Phytologist_](https://doi.org/10.1111/nph.16356)
 
-+ Kelli: XXX
++ Kelli: Tsushima et al (2019). Genome plasticity mediated by transposable elements in the plant pathogenic fungus _Colletotrichum higginsianum_. [Genome Biology and Evolution, 11(3)](https://doi.org/10.1093/gbe/evz087)
 
 ## Archive
 **Thursday 5 March 2020 12 noon in D5.02** 
