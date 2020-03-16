@@ -2,21 +2,25 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Monday 16th March 2020 12 noon in D5.02**<br>
-+ Kate: Thomas, G.W.C., Dohmen, E., Hughes, D.S.T. et al. Gene content evolution in the arthropods. [Genome Biol 21, 15 (2020).](https://doi.org/10.1186/s13059-019-1925-7)
-+ Anna: Salamanna et al (2020). A rationale for the use of clotted vertebral bone marrow to aid tissue regeneration following spinal surgery. [Scientific Reports 10, 4115.](https://doi.org/10.1038/s41598-020-60934-2)
-+ David: Akakpo _et al_ (2020) The impact of transposable elements on the structure, evolution and function of the rice genome. [_New Phytologist_](https://doi.org/10.1111/nph.16356)
-+ Kelli: Tsushima et al (2019). Genome plasticity mediated by transposable elements in the plant pathogenic fungus _Colletotrichum higginsianum_. [Genome Biology and Evolution, 11(3)](https://doi.org/10.1093/gbe/evz087)
-
-
-## Next week
 **Monday 23th March 2020 12 noon in D5.02**<br>
 + Monika:
 + Fiona: 
 + Murray:
 + Baojun: 
++ cake: [beetroot chocolate brownies](https://www.jamieoliver.com/recipes/chocolate-recipes/epic-chocolate-and-beetroot-cake/) if someone can recommend a good egg-replacement, this can easily be gluten-free and vegan?
+
+## Next week
+**Monday 30th March 2020 12 noon in D5.02**<br>
++ everyone:
 
 ## Archive
+**Monday 16th March 2020 12 noon in D5.02**<br>
++ Kate: Thomas, G.W.C., Dohmen, E., Hughes, D.S.T. et al. Gene content evolution in the arthropods. [Genome Biol 21, 15 (2020).](https://doi.org/10.1186/s13059-019-1925-7)
++ Anna: Salamanna et al (2020). A rationale for the use of clotted vertebral bone marrow to aid tissue regeneration following spinal surgery. [Scientific Reports 10, 4115.](https://doi.org/10.1038/s41598-020-60934-2)
++ David: Akakpo _et al_ (2020) The impact of transposable elements on the structure, evolution and function of the rice genome. [_New Phytologist_](https://doi.org/10.1111/nph.16356)
++ Kelli: Tsushima et al (2019). Genome plasticity mediated by transposable elements in the plant pathogenic fungus _Colletotrichum higginsianum_. [Genome Biology and Evolution, 11(3)](https://doi.org/10.1093/gbe/evz087)
++ cake: Fiona's marble chocolate birthday cake.
+
 **Thursday 12 March 2020 12 noon in D5.02**<br>
 (Murray away)
 + Everyone:   Vakirlis et al., 2020, Synteny-based analyses indicate that sequence divergence is not the main source of orphan genes, [elife](https://elifesciences.org/articles/53500)
