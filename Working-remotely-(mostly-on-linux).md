@@ -68,6 +68,18 @@ Then you can just log in like
 ssh massey
 ```
 
+# Download files from your Massey computer. 
+
+Once you have ssh setup, it should be easy to download files to look at them and or analyse them with programs on your home computer. `scp` is like `cp` but over the the securey connection. To download something from your home directory you need to do something like this (the format is [host]:/path/to/file and tilde is OK to use).
+
+![#73C322] 
+```sh
+scp massey:~/project/analysis/ms/figures/Fig1A.png .
+```
+
+(Note, If you don't set up an `.ssh/config` you'll need to give your username too, something like `david@ITXXXXX:~/..`.
+
+If you odn't have a shell setup on your home computer, there are a lot of graphical scp clients (I have one called "cyberduck" which is... OK I guess?).
 
 # Set up RstudioServer
 
