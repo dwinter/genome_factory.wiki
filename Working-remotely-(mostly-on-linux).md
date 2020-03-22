@@ -72,7 +72,7 @@ ssh massey
 
 Once you have ssh setup, it should be easy to download files to look at them and or analyse them with programs on your home computer. `scp` is like `cp` but over the the securey connection. To download something from your home directory you need to do something like this (the format is [host]:/path/to/file and tilde is OK to use).
 
-![#73C322] 
+![#73C322](https://placehold.it/15/73C322/000000?text=+)
 ```sh
 scp massey:~/project/analysis/ms/figures/Fig1A.png .
 ```
