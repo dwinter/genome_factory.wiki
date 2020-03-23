@@ -2,15 +2,14 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Monday 23th March 2020 12 noon in D5.02**<br>
+**Monday 30th March 2020 12 noon in cyberspace**<br>
 + Monika:
 + Fiona: 
 + Murray:
 + Baojun: 
-+ cake: [beetroot chocolate brownies](https://www.jamieoliver.com/recipes/chocolate-recipes/epic-chocolate-and-beetroot-cake/) if someone can recommend a good egg-replacement, this can easily be gluten-free and vegan?
 
 ## Next week
-**Monday 30th March 2020 12 noon in D5.02**<br>
+**Monday 6th April 2020 12 noon in cyberspace**<br>
 + everyone:
 
 ## Archive
