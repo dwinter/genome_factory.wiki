@@ -4,7 +4,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## This week
 **Monday 30th March 2020 12 noon in cyberspace**<br>
 + Monika:
-+ Fiona: 
++ Fiona: Yaqing Fang, Yiting Nie, Marshare Penny Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis [Journal of Medical Virology, 2020] https://doi.org/10.1002/jmv.25750
 + Murray:
 + Baojun: 
 
