@@ -6,7 +6,8 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Monika:
 + Fiona: Yaqing Fang, Yiting Nie, Marshare Penny Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis [Journal of Medical Virology, 2020] https://doi.org/10.1002/jmv.25750
 + Murray:
-+ Baojun: 
++ Baojun: Molecular evidence for the loss of three basic tastes in penguins. Curr Biol. 2015 Feb 16;25(4):R141-2. doi: 10.1016/j.cub.2015.01.026.
+
 
 ## Next week
 **Monday 6th April 2020 12 noon in cyberspace**<br>
