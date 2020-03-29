@@ -3,7 +3,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
 **Monday 30th March 2020 12 noon in cyberspace**<br>
-+ Monika:
++ Monika: KAndersen, K.G., Rambaut, A., Lipkin, W.I. et al. The proximal origin of SARS-CoV-2. Nat Med (2020). https://doi.org/10.1038/s41591-020-0820-9
 + Fiona: Yaqing Fang, Yiting Nie, Marshare Penny Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis [Journal of Medical Virology, 2020] https://doi.org/10.1002/jmv.25750
 + Murray:
 + Baojun: Molecular evidence for the loss of three basic tastes in penguins. Curr Biol. 2015 Feb 16;25(4):R141-2. doi: 10.1016/j.cub.2015.01.026.
