@@ -2,18 +2,20 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Monday 30th March 2020 12 noon in cyberspace**<br>
-+ Monika: KAndersen, K.G., Rambaut, A., Lipkin, W.I. et al. The proximal origin of SARS-CoV-2. Nat Med (2020). https://doi.org/10.1038/s41591-020-0820-9
-+ Fiona: Yaqing Fang, Yiting Nie, Marshare Penny Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis [Journal of Medical Virology, 2020] https://doi.org/10.1002/jmv.25750
-+ Murray:
-+ Baojun: Molecular evidence for the loss of three basic tastes in penguins. Curr Biol. 2015 Feb 16;25(4):R141-2. doi: 10.1016/j.cub.2015.01.026.
+**Monday 6th April 2020 11am in cyberspace**<br>
++ everyone:
 
 
 ## Next week
-**Monday 6th April 2020 12 noon in cyberspace**<br>
-+ everyone:
+**Monday 13th April 2020 11am in cyberspace**<br>
++ 
 
 ## Archive
+**Monday 30th March 2020 11am in cyberspace**<br>
++ Monika: KAndersen, K.G., Rambaut, A., Lipkin, W.I. et al. The proximal origin of SARS-CoV-2. Nat Med (2020). https://doi.org/10.1038/s41591-020-0820-9
++ Fiona: Yaqing Fang, Yiting Nie, Marshare Penny Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis [Journal of Medical Virology, 2020] https://doi.org/10.1002/jmv.25750
++ Baojun: Molecular evidence for the loss of three basic tastes in penguins. Curr Biol. 2015 Feb 16;25(4):R141-2. doi: 10.1016/j.cub.2015.01.026.
+
 **Monday 16th March 2020 12 noon in D5.02**<br>
 + Kate: Thomas, G.W.C., Dohmen, E., Hughes, D.S.T. et al. Gene content evolution in the arthropods. [Genome Biol 21, 15 (2020).](https://doi.org/10.1186/s13059-019-1925-7)
 + Anna: Salamanna et al (2020). A rationale for the use of clotted vertebral bone marrow to aid tissue regeneration following spinal surgery. [Scientific Reports 10, 4115.](https://doi.org/10.1038/s41598-020-60934-2)
