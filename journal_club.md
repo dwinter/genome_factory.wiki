@@ -3,7 +3,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
 **Monday 6th April 2020 11am in cyberspace**<br>
-+ everyone:
++ everyone: Quintana-Murci, L. Human Immunology through the Lens of Evolutionary Genetics. Cell (2019). https://doi.org/10.1016/j.cell.2019.02.033
 
 
 ## Next week
