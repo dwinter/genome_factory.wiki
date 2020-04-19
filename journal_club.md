@@ -2,15 +2,21 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
+**Monday 20th April 2020 11am in cyberspace**<br>
++ everyone: Langdon et al., Postglacial migration shaped the genomic diversity and global distribution of the wild ancestor of lager-brewing hybrids. PloS One (2020).  https://doi.org/10.1371/journal.pgen.1008680
++ everyone: Linquist S., Doolittle W. F. and Palazzo F. P. Getting clear about the F-word in genomics. PloS Genetics (2020) https://doi.org/10.1371/journal.pgen.1008702
+
+## Next week
+**Monday 27th April 2020 11am in cyberspace**<br>
+
+
+## Archive
+**Monday 13th April 2020 11am in cyberspace**<br>
++  EASTER BREAK
+
 **Monday 6th April 2020 11am in cyberspace**<br>
 + everyone: Quintana-Murci, L. Human Immunology through the Lens of Evolutionary Genetics. Cell (2019). https://doi.org/10.1016/j.cell.2019.02.033
 
-
-## Next week
-**Monday 13th April 2020 11am in cyberspace**<br>
-+ 
-
-## Archive
 **Monday 30th March 2020 11am in cyberspace**<br>
 + Monika: KAndersen, K.G., Rambaut, A., Lipkin, W.I. et al. The proximal origin of SARS-CoV-2. Nat Med (2020). https://doi.org/10.1038/s41591-020-0820-9
 + Fiona: Yaqing Fang, Yiting Nie, Marshare Penny Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis [Journal of Medical Virology, 2020] https://doi.org/10.1002/jmv.25750
