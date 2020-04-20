@@ -2,15 +2,22 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
+**Tuesday 28th April 2020 11am in cyberspace**<br>
++ David:
++ Kate:
++ Kelli:
++ Fiona:
+
+
+## Next week
+**Monday 4th May 2020 11am in cyberspace**<br>
++ everyone: 
+
+## Archive
 **Monday 20th April 2020 11am in cyberspace**<br>
 + everyone: Langdon et al., Postglacial migration shaped the genomic diversity and global distribution of the wild ancestor of lager-brewing hybrids. PloS One (2020).  https://doi.org/10.1371/journal.pgen.1008680
 + everyone: Linquist S., Doolittle W. F. and Palazzo F. P. Getting clear about the F-word in genomics. PloS Genetics (2020) https://doi.org/10.1371/journal.pgen.1008702
 
-## Next week
-**Monday 27th April 2020 11am in cyberspace**<br>
-
-
-## Archive
 **Monday 13th April 2020 11am in cyberspace**<br>
 +  EASTER BREAK
 
