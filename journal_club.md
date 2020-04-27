@@ -4,7 +4,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## This week
 **Tuesday 28th April 2020 11am in cyberspace**<br>
 + David:
-+ Kate:
++ Kate: Darnell, J.E. (2011) Life's indispensible molecule (chapter2). Coldspring Harbor Laboratory Press
 + Kelli:
 + Fiona: Antshel, K., Faraone, S., Maglione, K., Doyle, A., Fried, R., Seidman, L., & Biederman, J. (2010). Executive functioning in high-IQ adults with ADHD. Psychological Medicine, 40(11), 1909-1918. https://www.cambridge.org/core/journals/psychological-medicine/article/executive-functioning-in-highiq-adults-with-adhd/D3102D8B8392B5567EA967614E8B2073
 
