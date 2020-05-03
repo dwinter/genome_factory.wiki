@@ -2,18 +2,23 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Tuesday 28th April 2020 11am in cyberspace**<br>
-+ David: Juba Nait Saada (2020) Identity-by-descent detection across 487,409 British samples reveals fine-scale population structure, evolutionary history, and trait associations: [Biorxiv](https://doi.org/10.1101/2020.04.20.029819)
+**Monday 4th May 2020 11am in cyberspace**<br>
 + Kate: Darnell, J.E. (2011) Life's indispensible molecule (chapter2). Coldspring Harbor Laboratory Press
-+ Kelli:
-+ Fiona: Antshel, K., Faraone, S., Maglione, K., Doyle, A., Fried, R., Seidman, L., & Biederman, J. (2010). Executive functioning in high-IQ adults with ADHD. Psychological Medicine, 40(11), 1909-1918. https://www.cambridge.org/core/journals/psychological-medicine/article/executive-functioning-in-highiq-adults-with-adhd/D3102D8B8392B5567EA967614E8B2073
++ Baojun: 
++ Monika: 
 
 
 ## Next week
-**Monday 4th May 2020 11am in cyberspace**<br>
-+ everyone: 
+**Monday 11th May 2020 11am in cyberspace**<br>
+everyone: 
+
 
 ## Archive
+**Tuesday 28th April 2020 11am in cyberspace**<br>
++ David: Juba Nait Saada (2020) Identity-by-descent detection across 487,409 British samples reveals fine-scale population structure, evolutionary history, and trait associations: [Biorxiv](https://doi.org/10.1101/2020.04.20.029819)
++ Kelli:
++ Fiona: Antshel, K., Faraone, S., Maglione, K., Doyle, A., Fried, R., Seidman, L., & Biederman, J. (2010). Executive functioning in high-IQ adults with ADHD. Psychological Medicine, 40(11), 1909-1918. https://www.cambridge.org/core/journals/psychological-medicine/article/executive-functioning-in-highiq-adults-with-adhd/D3102D8B8392B5567EA967614E8B2073
+
 **Monday 20th April 2020 11am in cyberspace**<br>
 + everyone: Langdon et al., Postglacial migration shaped the genomic diversity and global distribution of the wild ancestor of lager-brewing hybrids. PloS One (2020).  https://doi.org/10.1371/journal.pgen.1008680
 + everyone: Linquist S., Doolittle W. F. and Palazzo F. P. Getting clear about the F-word in genomics. PloS Genetics (2020) https://doi.org/10.1371/journal.pgen.1008702
