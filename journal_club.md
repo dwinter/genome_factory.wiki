@@ -5,9 +5,9 @@ If you have time, add the name of the paper you're looking at and a link ;p
 **Monday 4th May 2020 11am in cyberspace**<br>
 + Kate: Darnell, J.E. (2011) Life's indispensible molecule (chapter2). Coldspring Harbor Laboratory Press
 + Baojun: 
-+ Monika: Skov et al 2020, The nature of Neanderthal introgression revealed by 27,566 Icelandic genomes (https://www.nature.com/articles/s41586-020-2225-9)
-check out the podcast: https://www.nature.com/articles/d41586-020-01170-6?utm_source=Nature+Briefing&utm_campaign=e299e2674e-briefing-dy-20200424&utm_medium=email&utm_term=0_c9dfd39373-e299e2674e-43581477
-and commentary: https://www.sciencemag.org/news/2020/04/neanderthal-dna-you-carry-may-have-surprisingly-little-impact-your-looks-moods?utm_campaign=news_daily_2020-04-22&et_rid=17774313&et_cid=3298698
++ Monika: Skov et al 2020, The nature of Neanderthal introgression revealed by 27,566 Icelandic genomes (https://www.nature.com/articles/s41586-020-2225-9
+*check out the podcast:* https://www.nature.com/articles/d41586-020-01170-6?utm_source=Nature+Briefing&utm_campaign=e299e2674e-briefing-dy-20200424&utm_medium=email&utm_term=0_c9dfd39373-e299e2674e-43581477
+*and commentary:* https://www.sciencemag.org/news/2020/04/neanderthal-dna-you-carry-may-have-surprisingly-little-impact-your-looks-moods?utm_campaign=news_daily_2020-04-22&et_rid=17774313&et_cid=3298698
 
 ## Next week
 **Monday 11th May 2020 11am in cyberspace**<br>
