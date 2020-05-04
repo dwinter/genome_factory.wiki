@@ -4,7 +4,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## This week
 **Monday 11th May 2020 11am in cyberspace**<br>
 + Baojun: 
-+ Kelli: 
++ Kelli: "Challenges and opportunities in transposable element research" -- assessed talk for Special Topics 700 level paper.
 
 ## Next week
 **Monday 18th May 2020 11am in cyberspace**<br>
