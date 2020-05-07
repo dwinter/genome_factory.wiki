@@ -3,7 +3,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
 **Monday 11th May 2020 11am in cyberspace**<br>
-+ Baojun: 
++ Baojun: Marco Mariotti, Gustavo Salinas, Toni Gabaldón, Vadim N. Gladyshev. Utilization of selenocysteine in early-branching fungal phyla. Nature Microbiology, 2019; DOI: 10.1038/s41564-018-0354-9
 + Kelli: "Challenges and opportunities in transposable element research" -- assessed talk for Special Topics 700 level paper.
 
 ## Next week
