@@ -2,15 +2,21 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Monday 11th May 2020 11am in cyberspace**<br>
-+ Baojun: Marco Mariotti, Gustavo Salinas, Toni Gabaldón, Vadim N. Gladyshev. Utilization of selenocysteine in early-branching fungal phyla. Nature Microbiology, 2019; DOI: 10.1038/s41564-018-0354-9
-+ Kelli: "Challenges and opportunities in transposable element research" -- assessed talk for Special Topics 700 level paper.
+**Monday 18th May 2020 11am in cyberspace**<br>
++ David:
++ Fiona:
 
 ## Next week
-**Monday 18th May 2020 11am in cyberspace**<br>
-+ 
+**Monday 25th May 2020 11am in cyberspace**<br>
+
+
 
 ## Archive
+**Monday 11th May 2020 11am in cyberspace**<br>
++ Baojun: Marco Mariotti, Gustavo Salinas, Toni Gabaldón, Vadim N. Gladyshev. Utilization of selenocysteine in early-branching fungal phyla. Nature Microbiology, 2019; DOI: 10.1038/s41564-018-0354-9
++ Kelli: "Challenges and opportunities in transposable element research" -- assessed talk for Special Topics 700 level paper. 
+
+
 **Monday 4th May 2020 11am in cyberspace**<br>
 + Kate: Darnell, J.E. (2011) Life's indispensible molecule (chapter2). Coldspring Harbor Laboratory Press
 + Monika: Skov et al 2020, The nature of Neanderthal introgression revealed by 27,566 Icelandic genomes (https://www.nature.com/articles/s41586-020-2225-9
