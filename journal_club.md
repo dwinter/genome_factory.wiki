@@ -3,7 +3,8 @@ If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
 **Monday 18th May 2020 11am in cyberspace**<br>
-+ David:
++ David: Evolution of genome structure in the Drosophila simulans species complex (Preprint) Kristi Montooth _et al_
+doi: https://doi.org/10.1101/2020.02.27.968743
 + Fiona:
 
 ## Next week
