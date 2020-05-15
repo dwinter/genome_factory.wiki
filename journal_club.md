@@ -5,7 +5,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 **Monday 18th May 2020 11am in cyberspace**<br>
 + David: Evolution of genome structure in the Drosophila simulans species complex (Preprint) Kristi Montooth _et al_
 doi: https://doi.org/10.1101/2020.02.27.968743
-+ Fiona:
++ Fiona: Drouin, G., Godin, J. R., & Pagé, B. (2011). The genetics of vitamin C loss in vertebrates. Current genomics, 12(5), 371–378. https://doi.org/10.2174/138920211796429736
 
 ## Next week
 **Monday 25th May 2020 11am in cyberspace**<br>
