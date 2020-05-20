@@ -2,17 +2,22 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Monday 18th May 2020 11am in cyberspace**<br>
-+ David: Evolution of genome structure in the Drosophila simulans species complex (Preprint) Kristi Montooth _et al_
-doi: https://doi.org/10.1101/2020.02.27.968743
-+ Fiona: Drouin, G., Godin, J. R., & Pagé, B. (2011). The genetics of vitamin C loss in vertebrates. Current genomics, 12(5), 371–378. https://doi.org/10.2174/138920211796429736
+**Monday 25th May 2020 11am in cyberspace**<br>
++ Kate: Murakami, H., Lam, I., Huang, P. et al. Multilayered mechanisms ensure that short chromosomes recombine in meiosis. Nature (2020). https://doi.org/10.1038/s41586-020-2248-2
++ Monika: 
+
 
 ## Next week
-**Monday 25th May 2020 11am in cyberspace**<br>
+**Tuesday 2nd June 2020 11am in cyberspace**<br>
 
 
 
 ## Archive
+**Monday 18th May 2020 11am in cyberspace**<br>
++ David: Evolution of genome structure in the Drosophila simulans species complex (Preprint) Kristi Montooth _et al_
+doi: https://doi.org/10.1101/2020.02.27.968743
++ Fiona: Drouin, G., Godin, J. R., & Pagé, B. (2011). The genetics of vitamin C loss in vertebrates. Current genomics, 12(5), 371–378. https://doi.org/10.2174/138920211796429736 
+
 **Monday 11th May 2020 11am in cyberspace**<br>
 + Baojun: Marco Mariotti, Gustavo Salinas, Toni Gabaldón, Vadim N. Gladyshev. Utilization of selenocysteine in early-branching fungal phyla. Nature Microbiology, 2019; DOI: 10.1038/s41564-018-0354-9
 + Kelli: "Challenges and opportunities in transposable element research" -- assessed talk for Special Topics 700 level paper. 
