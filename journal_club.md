@@ -4,7 +4,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## This week
 **Monday 25th May 2020 11am in cyberspace**<br>
 + Kate: Murakami, H., Lam, I., Huang, P. et al. Multilayered mechanisms ensure that short chromosomes recombine in meiosis. Nature (2020). https://doi.org/10.1038/s41586-020-2248-2
-+ Monika: 
++ Monika: Harris DN, Kessler MG, Shetty AC, Weeks DE,.... McGarvey ST,  O’Connor TD *Evolutionary history of modern Samoans.* PNAS 2020. https://www.pnas.org/content/117/17/9458
 
 
 ## Next week
