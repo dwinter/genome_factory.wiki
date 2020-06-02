@@ -2,17 +2,24 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
+**Monday 8th May 2020 11am in cyberspace**<br>
++ Baojun:
++ Kelli:
+
+## Next week
+**Monday 15th May 2020 11am in cyberspace**<br>
++ David:
++ Fiona:
+
+
+## Archive
+**Tuesday 2nd June 2020 11am in cyberspace**<br>
+Queens Birthday weekend
+
 **Monday 25th May 2020 11am in cyberspace**<br>
 + Kate: Murakami, H., Lam, I., Huang, P. et al. Multilayered mechanisms ensure that short chromosomes recombine in meiosis. Nature (2020). https://doi.org/10.1038/s41586-020-2248-2
 + Monika: Harris DN, Kessler MG, Shetty AC, Weeks DE,.... McGarvey ST,  O’Connor TD **Evolutionary history of modern Samoans.** PNAS 2020. https://www.pnas.org/content/117/17/9458
 
-
-## Next week
-**Tuesday 2nd June 2020 11am in cyberspace**<br>
-
-
-
-## Archive
 **Monday 18th May 2020 11am in cyberspace**<br>
 + David: Evolution of genome structure in the Drosophila simulans species complex (Preprint) Kristi Montooth _et al_
 doi: https://doi.org/10.1101/2020.02.27.968743
