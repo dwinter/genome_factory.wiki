@@ -2,17 +2,31 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
-**Monday 8th June 2020 11am in cyberspace**<br>
-+ Baojun:
-+ Kelli: Dieng, H. et al. (2019). The electronic song “Scary Monsters and Nice Sprites” reduces host attack and mating success in the dengue vector Aedes aegypti. Acta Tropica 194, 93-99. https://doi.org/10.1016/j.actatropica.2019.03.027
+**Thurs 30th July 2020 12 noon in D5.02**<br>
++ Monika: 
 
 ## Next week
-**Monday 15th May 2020 11am in cyberspace**<br>
-+ David:
-+ Fiona:
+**Monday 3rd August 2020 11am in D5.02**<br>
++
 
+**Thurs 6th August 2020 12 noon in D5.02**<br>
++
 
 ## Archive
+**Monday 27th July 2020 11am in D5.02**<br>
++ David: Aspergillosis talk 
+
+**Monday 20th July 2020 11am in cyberspace**<br>
+**Monday 13th July 2020 11am in cyberspace**<br>
+**Monday 6th July 2020 11am in cyberspace**<br>
+**Monday 29th June 2020 11am in cyberspace**<br>
+**Monday 22nd June 2020 11am in cyberspace**<br>
+**Monday 15th June 2020 11am in cyberspace**<br>
+
+**Monday 8th June 2020 11am in cyberspace**<br>
++ Baojun: 
++ Kelli: Dieng, H. et al. (2019). The electronic song “Scary Monsters and Nice Sprites” reduces host attack and mating success in the dengue vector Aedes aegypti. Acta Tropica 194, 93-99. https://doi.org/10.1016/j.actatropica.2019.03.027
+
 **Tuesday 2nd June 2020 11am in cyberspace**<br>
 Queens Birthday weekend
 
