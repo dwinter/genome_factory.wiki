@@ -36,4 +36,5 @@ chrom_names
 ```                                                                                                                                                                          
                                                                                                                                                                              
 ```sh                                                                                                                                                                        
-[1] "Chr
+[1] "Chr1" "Chr2" "Chr3" "Chr4" "Chr5" "Chr6" "Chr7"                                                                                                                         
+```
