@@ -24,9 +24,9 @@ https://www.nature.com/articles/s41586-020-2487-2
 **Monday 6th July 2020 11am in cyberspace**<br>
 **Monday 29th June 2020 11am David: Discussion of the draft on the Aspergillosis<br>
 **Monday 22nd June 2020 11am in cyberspace**<br>
-**Monday 15th June 2020 11am<br>
+**Monday 15th June 2020 11am**<br>
 + Kelli: Dieng, H. et al. (2019). The electronic song “Scary Monsters and Nice Sprites” reduces host attack and mating success in the dengue vector Aedes aegypti. Acta Tropica 194, 93-99. https://doi.org/10.1016/j.actatropica.2019.03.027
-**Monday 8th June 2020 11am <br>
+**Monday 8th June 2020 11am**<br>
 + Baojun: Discussion of super-pangenome draft
 
 
