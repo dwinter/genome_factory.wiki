@@ -4,6 +4,9 @@ If you have time, add the name of the paper you're looking at and a link ;p
 ## This week
 **Thurs 30th July 2020 12 noon in D5.02**<br>
 + Monika: 
+Ioannidis 2020, Native American gene flow into Polynesia predating Easter Island settlement | Nature
+https://www.nature.com/articles/s41586-020-2487-2
+
 
 ## Next week
 **Monday 3rd August 2020 11am in D5.02**<br>
