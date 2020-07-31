@@ -4,11 +4,11 @@ This page demonstrates how to do embarrassingly parallel projects in R and unix.
 
 # Parallel in R
 
-The easiest way I know of to run analyses in parallel in R is the `parallel` package, which comes installed with recent versions of R. There are lots of complex ways to manage particular clusters in R, but the easiest way to do simple parallelisation is `mclapply`.
+The easiest way I know of to run analyses in parallel in R is the `parallel` package, which comes installed with recent versions of R. There are lots of complex ways to manage cluster formats in R, but the easiest way to do simple parallelisation is `mclapply`.
 
 Let's consider a simple function that takes a DNA sequence and calculates the GC content (...or in this case returns a random number...).
 
-We start by defining the function to use in a single case. To make the parrelisation clearer, I'm going to have the function sleep for 3 seconds before returning a number and the chromosome name (needed so we can keep track of which one the result came from).
+We start by defining the function to use in a single case. To make the parallelisation clearer, I'm going to have the function sleep for 3 seconds before returning a number and the chromosome name. When you want to sticth together lots of little answers into one big one, it's a good idea to return a list of values, including the input paramters for the function (so you can tell which run a given result comes from when it get's put back together).
 
 ```r
 library("parallel")
@@ -28,7 +28,7 @@ $value
 [1] 0.1271393
 ```
 
-Now, imagine we want to run this for all 7 chromosomes in an Epichloe assembly (always 7...). We could use lapply or a for loop to iterate over all chromosomes. Starting by making the vector of chromosome names...
+Now, imagine we want to run this for all 7 chromosomes in an Epichloe assembly (always 7...). We could use lapply or a for loop to iterate over all chromosomes. Starting by making the vector of chromosome names to use an inputs for the loop:
 
 
 ```r
@@ -85,7 +85,7 @@ knitr::kable(res_df)
 
 ## Getting tricky in R
 
-Sometime you may want to run quite complext analyses or simulations in R, that ake much more than one input paramter. This can still be done with mclapply. You just need to first create a list of input paramters. Take a function with three inputs
+Sometime you may want to run quite complex analyses or simulations in R, that make much more than one input parameter. This can still be done with mclapply. You just need to first create a list of input parameters. Consider a new function with three inputs
 
 
 
@@ -114,17 +114,17 @@ $result
 ```
 
 
-To run this with several difference paramters values, firs create a list of lists, each with the value for one run:
+To run this with several difference paramters values, first create a list of lists, each with the values for one run:
 
 
-```{r}
+```r
 run_parms <- list( 
    run_A = list( n = 10, mean =1, variance =0.01), 
    run_B = list( n = 10, mean =5, variance =0.01), 
    run_C = list( n = 10, mean =1, variance =0.1)
 )
 ```
-Then mclapply over this use, make use of `do.call` to pass each sub-list to the simulation function
+Then mclapply over this list, making use of `do.call` to pass each sub-list to the simulation function. 
 
 
 ```
@@ -138,4 +138,12 @@ knitr::kable(bind_rows(res))
 | 10|    5| 0.01| 0.5824784|
 | 10|    1| 0.10| 0.7387391|
 
+If the first line is confusing, remember do.call passes a list of arguement to a function. You could write this out a little longer as
+
+```r
+run_one_sim <- function(arg_list){
+  do.call(complex_sim, arg_list)
+}
+res <- mclapply(run_parms, run_one_sim, mc.cores=3)
+```
 
