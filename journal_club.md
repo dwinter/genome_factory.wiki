@@ -2,20 +2,26 @@
 If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
+**Monday 10th August 2020 11am in D5.02**<br>
++
+
+**Thurs 13th August 2020 12 noon in D5.02**<br>
++
+
+
+## Next week
+**Monday 17th August 2020 11am in D5.02**<br>
++
+
+**Thurs 21st August 2020 12 noon in D5.02**<br>
++
+
+## Archive
 **Thurs 30th July 2020 12 noon in D5.02**<br>
 + Monika: 
 Ioannidis 2020, Native American gene flow into Polynesia predating Easter Island settlement | Nature
 https://www.nature.com/articles/s41586-020-2487-2
 
-
-## Next week
-**Monday 3rd August 2020 11am in D5.02**<br>
-+
-
-**Thurs 6th August 2020 12 noon in D5.02**<br>
-+
-
-## Archive
 **Monday 27th July 2020 11am in D5.02**<br>
 + David: Aspergillosis talk 
 
