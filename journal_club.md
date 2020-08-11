@@ -14,7 +14,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 **Monday 17th August 2020 11am in D5.02**<br>
 +
 
-**Thurs 21st August 2020 12 noon in D5.02**<br>
+**Thurs 20th August 2020 12 noon in D5.02**<br>
 +
 
 ## Archive
