@@ -3,10 +3,11 @@ If you have time, add the name of the paper you're looking at and a link ;p
 
 ## This week
 **Monday 10th August 2020 11am in D5.02**<br>
-+
++ David: Geoghan et al., Genomic epidemiology reveals transmission patterns and dynamics of SARS-CoV-2 in Aotearoa New Zealand, medRxiv 2020.08.05.20168930; doi: https://doi.org/10.1101/2020.08.05.20168930 
++ Kate: Jiao, W.-B., Schneeberger, K., 2020. Chromosome-level assemblies of multiple Arabidopsis genomes reveal hotspots of rearrangements with altered evolutionary dynamics. Nat Commun 11, 989. https://doi.org/10.1038/s41467-020-14779-y
 
-**Thurs 13th August 2020 12 noon in D5.02**<br>
-+
+**Wed 12th August 2020 12 noon in D5.02**<br>
++ Baojun: Paper edits
 
 
 ## Next week
