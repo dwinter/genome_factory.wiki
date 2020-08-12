@@ -7,7 +7,7 @@ If you have time, add the name of the paper you're looking at and a link ;p
 + Kate: Jiao, W.-B., Schneeberger, K., 2020. Chromosome-level assemblies of multiple Arabidopsis genomes reveal hotspots of rearrangements with altered evolutionary dynamics. Nat Commun 11, 989. https://doi.org/10.1038/s41467-020-14779-y
 
 **Wed 12th August 2020 12 noon in D5.02**<br>
-+ Baojun: Paper edits
++ Baojun: Nejman, D.,et al. 2020. The human tumor microbiome is composed of tumor type–specific intracellular bacteria. Science 368, 973. https://doi.org/10.1126/science.aay9189
 
 
 ## Next week
