@@ -70,7 +70,7 @@ The first step of using topGO is making what's known as the `topGO data object`.
 You can do so with this script:
 ```R
 make_topGO_DO <- function(gene_list, ontology, gene2GO_list){
-  topGO_data <- new("topGOdata", ontology = ontology, allGenes = interesting_genes,
+  topGO_data <- new("topGOdata", ontology = ontology, allGenes = gene_list,
                     annot = annFUN.gene2GO, gene2GO = gene2GO_list)
   fishers_result <- runTest(topGO_data, algorithm = "elim", statistic = "fisher")
   fishers_table <- GenTable(topGO_data, Fishers = fishers_result, useLevels = TRUE)
